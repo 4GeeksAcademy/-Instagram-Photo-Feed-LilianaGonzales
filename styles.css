@@ -1,0 +1,56 @@
+body{
+margin: 0;
+}
+#feed-header{
+    display: flex;
+    justify-content: center;
+}
+#feed-header h1{
+    margin: 5px;
+    margin-top: 10px;
+}
+#feed-body{
+    padding: 30px 0;
+    background-color: rgb(227, 230, 233);
+}
+.post{
+    display: flex;
+    flex-direction: column;
+    width: 768px;
+    margin: auto; 
+    /* align-items: center; */
+    margin-top: 30px;
+    background-color: white;
+}
+.post-header{
+    display: flex;
+    justify-content: space-between;
+}
+.post-cantidad{
+    color: rgb(213, 218, 218);
+    padding-right: 10px;
+    font-size: 18px;
+}
+.post-footer-contenido{
+    margin: 0;
+    padding: 20px;
+}
+.post-title{
+    font-weight: 950;
+    font-size: 20px;
+    padding-left: 10px;
+}
+#post-line{
+    padding-bottom: 70px;
+    border: 0;
+    height: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+#post-line-footer{
+    margin-top: 70px;
+    border: 0;
+    height: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
